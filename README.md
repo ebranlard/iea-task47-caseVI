@@ -1,2 +1,2 @@
-# iea-task47-caseV
-IEA Wind Task 47 - Case V - Unsteady Airfoil Aerodynamics
+# iea-task47-caseVI
+IEA Wind Task 47 - Case VI - Unsteady Airfoil Aerodynamics
